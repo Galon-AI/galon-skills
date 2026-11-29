@@ -1,0 +1,15 @@
+{
+  "name": "galon",
+  "owner": { "name": "GALON AI LTD", "email": "contact@galon.ai" },
+  "metadata": { "description": "Galon Cloud skills for coding agents." },
+  "plugins": [
+    {
+      "name": "galon",
+      "source": "./",
+      "description": "Agent Skills for Galon Cloud: deploy, backend, auth, database, storage, email, search, geo, AI and full-stack apps.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/Galon-AI/galon-skills"
+    }
+  ]
+}

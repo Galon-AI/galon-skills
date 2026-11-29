@@ -1,0 +1,6 @@
+{
+  "name": "galon",
+  "version": "1.0.0",
+  "contextFileName": "AGENTS.md",
+  "mcpServers": { "galon": { "httpUrl": "https://api.galon.ai/v1/mcp" } }
+}

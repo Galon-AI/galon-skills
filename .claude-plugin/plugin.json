@@ -1,0 +1,10 @@
+{
+  "name": "galon",
+  "description": "Agent Skills for Galon Cloud: deploy, backend functions, auth, databases, storage, email, search, geo, AI and full-stack apps, with the approval model and the real limits.",
+  "version": "1.0.0",
+  "author": { "name": "GALON AI LTD", "email": "contact@galon.ai", "url": "https://galon.ai" },
+  "homepage": "https://cloud.galon.ai/cloud/docs",
+  "repository": "https://github.com/Galon-AI/galon-skills",
+  "license": "MIT",
+  "keywords": ["galon", "deploy", "hosting", "functions", "postgres", "storage", "email", "search", "geo", "ai", "mcp", "agent-skills"]
+}
